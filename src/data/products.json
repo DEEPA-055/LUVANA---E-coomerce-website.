@@ -1,0 +1,702 @@
+[
+  {
+    "id": "handloom-scarf-01",
+    "name": "Handloom Cotton Scarf",
+    "price": 1499,
+    "category": "textiles",
+    "images": [
+      "https://images.unsplash.com/photo-1738774106908-04ea849dec8e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1738774106901-48f0d0198f96?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "artisan": "Meera Patel",
+    "location": "Kutch, Gujarat",
+    "story": "Woven on a traditional pit loom, this scarf supports a family-run weaving cluster preserving handloom heritage.",
+    "description": "Soft, breathable cotton scarf with natural dyes and hand-twisted fringes. Size: 70 x 200 cm."
+  },
+  {
+    "id": "terracotta-planter-02",
+    "name": "Terracotta Planter",
+    "price": 999,
+    "category": "pottery",
+    "images": [
+      "https://images.unsplash.com/photo-1638400910422-4723bde20b7e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1673615349309-e975108613f0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    ],
+    "artisan": "Ravi Kumar",
+    "location": "Khurja, Uttar Pradesh",
+    "story": "Crafted with locally sourced clay and fired in small-batch kilns.",
+    "description": "Matte finish planter with drainage hole. Diameter: 15 cm; Height: 12 cm."
+  },
+  {
+    "id": "ajrak-stole-03",
+    "name": "Ajrak Block-print Stole",
+    "price": 1799,
+    "category": "textiles",
+    "images": [
+      "https://media.istockphoto.com/id/1274699067/photo/portrait-of-fashionable-woman.jpg?s=2048x2048&w=is&k=20&c=ZtyRuWByS-GSR76iCdQjBnkwv_Mp0ObuwwGK68MuKMM=",
+      "https://dukaan.b-cdn.net/700x700/webp/media/a23b3463-025c-49c9-bcc9-51769c5a830d.jpg"
+    ],
+    "artisan": "Sajid Ansari",
+    "location": "Barmer, Rajasthan",
+    "story": "Hand block-printed using natural indigo and madder; a craft passed down generations.",
+    "description": "Modal silk stole with intricate Ajrak motifs. Size: 50 x 200 cm."
+  },
+  {
+    "id": "brass-lamp-04",
+    "name": "Handcrafted Brass Lamp",
+    "price": 2499,
+    "category": "metalwork",
+    "images": [
+      "https://i.pinimg.com/736x/d0/b3/d9/d0b3d99f5389571b50c218468b2eabba.jpg",
+      "https://i.etsystatic.com/33754321/c/1424/1424/316/194/il/9004f2/4581262005/il_300x300.4581262005_7eu6.jpg"
+    ],
+    "artisan": "Abdul Rahman",
+    "location": "Moradabad, Uttar Pradesh",
+    "story": "Crafted using traditional metalworking techniques passed down through generations.",
+    "description": "Elegant brass table lamp with intricate engravings. Height: 45 cm; Base: 20 cm."
+  },
+  {
+    "id": "wooden-bowl-05",
+    "name": "Carved Wooden Bowl",
+    "price": 899,
+    "category": "woodwork",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.i_Y3YWvb78xOx7tqNpAJ9gHaE2?pid=Api&P=0&h=220",
+      "https://i.pinimg.com/originals/9d/04/08/9d04080d263489ada428d9b708624887.jpg"
+    ],
+    "artisan": "Lakshmi Devi",
+    "location": "Saharanpur, Uttar Pradesh",
+    "story": "Hand-carved from sustainably sourced teak wood using traditional chiseling techniques.",
+    "description": "Beautiful wooden bowl perfect for serving or display. Diameter: 25 cm; Depth: 8 cm."
+  },
+  {
+    "id": "embroidery-pillow-06",
+    "name": "Embroidered Cushion Cover",
+    "price": 1299,
+    "category": "textiles",
+    "images": [
+      "https://i.etsystatic.com/12410412/r/il/5e78dc/2064264953/il_1140xN.2064264953_2r6i.jpg",
+      "https://tse2.mm.bing.net/th/id/OIP.VqAGP1BrjVlN6-onnqEquAHaG6?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Fatima Begum",
+    "location": "Lucknow, Uttar Pradesh",
+    "story": "Hand-embroidered using traditional Chikankari techniques with fine silk threads.",
+    "description": "Elegant cushion cover with intricate floral embroidery. Size: 45 x 45 cm."
+  },
+  {
+    "id": "banana-fiber-bag-07",
+    "name": "Banana Fiber Tote Bag",
+    "price": 799,
+    "category": "textiles",
+    "images": [
+      "https://i.pinimg.com/originals/a7/45/ab/a745ab38ccea7b73dec7d828dccb0958.jpg",
+      "https://1.bp.blogspot.com/-PYJpdCjoksc/YG6NItjY-nI/AAAAAAAAc-s/ov4_1Yfksrc4B14I3VcNL_wVKi8alPCMgCLcBGAsYHQ/w1200-h630-p-k-no-nu/banana5.jpg"
+    ],
+    "artisan": "Sunita Devi",
+    "location": "Kerala",
+    "story": "Woven from natural banana fiber, supporting sustainable farming communities.",
+    "description": "Eco-friendly tote bag with leather handles. Size: 35 x 40 cm."
+  },
+  {
+    "id": "copper-vase-08",
+    "name": "Hand-hammered Copper Vase",
+    "price": 1899,
+    "category": "metalwork",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.osbgguaDRwVPc__RpqXD2QHaHa?pid=Api&P=0&h=220",
+      "https://tse1.mm.bing.net/th/id/OIP.osbgguaDRwVPc__RpqXD2QHaHa?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Rajesh Kumar",
+    "location": "Jodhpur, Rajasthan",
+    "story": "Traditional Rajasthani copper workmanship with intricate hammered patterns.",
+    "description": "Beautiful copper vase with traditional motifs. Height: 30 cm; Diameter: 18 cm."
+  },
+  {
+    "id": "bamboo-basket-09",
+    "name": "Bamboo Storage Basket",
+    "price": 599,
+    "category": "bamboo",
+    "images": [
+      "https://cdn.notonthehighstreet.com/fs/cc/62/85b6-23a3-4e82-b432-0db2b1ed77a4/original_bamboo-storage-basket.jpg",
+      "https://down-ph.img.susercontent.com/file/sg-11134201-22120-0pbomxu5bflv0d"
+    ],
+    "artisan": "Bikash Das",
+    "location": "Assam",
+    "story": "Hand-woven bamboo basket using age-old techniques from the Northeast.",
+    "description": "Natural bamboo basket perfect for storage. Size: 25 x 25 x 15 cm."
+  },
+  {
+    "id": "silk-saree-10",
+    "name": "Handwoven Silk Saree",
+    "price": 3499,
+    "category": "textiles",
+    "images": [
+      "https://www.memeraki.com/cdn/shop/products/line-texture-beige-handwoven-silk-saree-memerakicom-625996_800x.jpg?v=1661327371",  
+      "https://tse3.mm.bing.net/th/id/OIP.qlErytUSxTLrFfRI6pVpwwHaKt?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Lakshmi Bai",
+    "location": "Kanchipuram, Tamil Nadu",
+    "story": "Traditional Kanchipuram silk saree with pure zari work and temple borders.",
+    "description": "Pure silk saree with intricate zari work. Length: 6.5 meters."
+  },
+  {
+    "id": "stone-sculpture-11",
+    "name": "Soapstone Sculpture",
+    "price": 2899,
+    "category": "stonework",
+    "images": [
+        "https://tse1.mm.bing.net/th/id/OIP.bwwHvsQiUvwEdtBgmBbB7AHaFi?pid=Api&P=0&h=220",
+        "https://a.1stdibscdn.com/inuit-soapstone-seal-hunter-for-sale/1121189/f_189043021588417786381/18904302_master.jpg"
+    ],
+    "artisan": "Mohan Singh",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-carved soapstone sculpture inspired by Mughal architecture.",
+    "description": "Intricately carved soapstone sculpture. Height: 25 cm; Weight: 2.5 kg."
+  },
+  {
+    "id": "jute-rug-12",
+    "name": "Hand-knotted Jute Rug",
+    "price": 2199,
+    "category": "textiles",
+    "images": [
+   "https://tse2.mm.bing.net/th/id/OIP.QkowsrUvcMqjToBM4z6whwHaHa?pid=Api&P=0&h=220",
+   "https://media.horchow.com/f_auto,q_auto:low,ar_4:5,c_fill,dpr_2.0,w_790/01/nm_4721032_100282_a"
+    ],
+    "artisan": "Rashida Khatun",
+    "location": "West Bengal",
+    "story": "Traditional hand-knotting technique using natural jute fibers.",
+    "description": "Natural jute rug with geometric patterns. Size: 120 x 180 cm."
+  },
+  {
+    "id": "leather-wallet-13",
+    "name": "Hand-stitched Leather Wallet",
+    "price": 899,
+    "category": "leatherwork",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.GSleIqOrXmbDBHvorftKbAHaE8?pid=Api&P=0&h=220", 
+      "https://baxterandblack.com/wp-content/uploads/2020/04/Leathergoods_leather-wallet3-1.jpg"
+    ],
+    "artisan": "Ahmed Khan",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-stitched leather wallet using traditional saddle-stitching technique.",
+    "description": "Genuine leather wallet with multiple card slots. Size: 11 x 9 cm."
+  },
+  {
+    "id": "ceramic-teapot-14",
+    "name": "Hand-thrown Ceramic Teapot",
+    "price": 1599,
+    "category": "pottery",
+    "images": [
+    "https://i.pinimg.com/originals/f8/46/bd/f846bd90d1a8c981bf06908c5a95d2ea.jpg",
+    "https://i.pinimg.com/originals/9f/82/03/9f82034006dfb32a3beb89e282bc5e08.jpg"
+    ],
+    "artisan": "Priya Sharma",
+    "location": "Khurja, Uttar Pradesh",
+    "story": "Hand-thrown on traditional potter's wheel with natural glazes.",
+    "description": "Beautiful ceramic teapot with natural glaze. Capacity: 800ml."
+  },
+  {
+    "id": "silver-jewelry-15",
+    "name": "Handcrafted Silver Necklace",
+    "price": 3999,
+    "category": "jewelry",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.AMLUqTqB_oeOwJ_StpqMOAHaJ4?pid=Api&P=0&h=220",
+      "https://tse4.mm.bing.net/th/id/OIP.6yW1836BdAKzhYpkjOdTIgAAAA?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Rekha Devi",
+    "location": "Jaipur, Rajasthan",
+    "story": "Traditional Rajasthani silver jewelry with intricate filigree work.",
+    "description": "Handcrafted silver necklace with traditional motifs. Weight: 45 grams."
+  },
+  {
+    "id": "coconut-shell-bowl-16",
+    "name": "Coconut Shell Bowl",
+    "price": 499,
+    "category": "natural",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.DvmjyYz8H2YkEniL8zy1IQHaHa?pid=Api&P=0&h=220",
+      "https://tse4.mm.bing.net/th/id/OIP.LuErFvDaLsyb3IIz7UdlJAHaHa?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Maria Fernandes",
+    "location": "Goa",
+    "story": "Hand-carved from sustainable coconut shells, supporting coastal communities.",
+    "description": "Natural coconut shell bowl with smooth finish. Diameter: 20 cm."
+  },
+  {
+    "id": "block-print-tablecloth-17",
+    "name": "Hand Block-printed Tablecloth",
+    "price": 1699,
+    "category": "textiles",
+    "images": [
+      "https://i.etsystatic.com/26404419/r/il/047fa5/3164054044/il_1588xN.3164054044_ao2r.jpg",
+      "https://i.etsystatic.com/33843276/r/il/717be8/4363029909/il_1140xN.4363029909_3jcj.jpg"
+    ],
+    "artisan": "Ramesh Chandra",
+    "location": "Bagru, Rajasthan",
+    "story": "Traditional Bagru block-printing using natural dyes and wooden blocks.",
+    "description": "Cotton tablecloth with traditional block prints. Size: 120 x 120 cm."
+  },
+  {
+    "id": "iron-wall-art-18",
+    "name": "Wrought Iron Wall Art",
+    "price": 1899,
+    "category": "metalwork",
+    "images": [
+      "https://gotohomerepair.com/wp-content/uploads/2017/11/large-metal-wall-decor-roselawnlutheran-in-large-wrought-iron-wall-art.jpg",
+      "https://www.bernardbeneito.com/wp-content/uploads/2018/03/well-liked-wall-decor-vintage-rod-iron-wall-art-home-decor-wrought-iron-wall-with-large-wrought-iron-wall-art.jpg"
+    ],
+    "artisan": "Bharat Singh",
+    "location": "Delhi",
+    "story": "Hand-forged wrought iron wall art using traditional blacksmithing techniques.",
+    "description": "Beautiful wrought iron wall decoration. Size: 60 x 40 cm."
+  },
+  {
+    "id": "bamboo-wind-chime-19",
+    "name": "Bamboo Wind Chime",
+    "price": 799,
+    "category": "bamboo",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.0_zcZa5C-ipdO0vUeN8pAwHaHa?pid=Api&P=0&h=220",
+      "https://m.media-amazon.com/images/I/71QqpqHBDrL._AC_.jpg"
+    ],
+    "artisan": "Tara Devi",
+    "location": "Sikkim",
+    "story": "Handcrafted bamboo wind chime with natural bamboo tubes and stones.",
+    "description": "Melodious bamboo wind chime. Length: 45 cm; 5 bamboo tubes."
+  },
+  {
+    "id": "silk-painting-20",
+    "name": "Hand-painted Silk Scarf",
+    "price": 2499,
+    "category": "textiles",
+    "images": [
+      "https://tse4.mm.bing.net/th/id/OIP.4xIw3A2X6O-ulnn6u2yS5AHaHV?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/21226103/r/il/e7b596/2209618693/il_fullxfull.2209618693_5ety.jpg"
+    ],
+    "artisan": "Anjali Desai",
+    "location": "Mumbai, Maharashtra",
+    "story": "Hand-painted silk scarf using traditional Kalamkari techniques.",
+    "description": "Exquisite hand-painted silk scarf. Size: 60 x 180 cm."
+  },
+  {
+    "id": "wooden-cutting-board-21",
+    "name": "Hand-carved Wooden Cutting Board",
+    "price": 1299,
+    "category": "woodwork",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.L61gPveVk5IyHRDwo1V4cAHaFw?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/19720456/r/il/4aadfa/2944440978/il_1140xN.2944440978_29m4.jpg"
+    ],
+    "artisan": "Vikram Singh",
+    "location": "Dehradun, Uttarakhand",
+    "story": "Hand-carved from sustainable teak wood with food-safe finish.",
+    "description": "Beautiful wooden cutting board. Size: 30 x 20 x 2 cm."
+  },
+  {
+    "id": "brass-bell-22",
+    "name": "Handcrafted Brass Bell",
+    "price": 699,
+    "category": "metalwork",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.Xoenwdqb4i40897AjrjBGgHaHa?pid=Api&P=0&h=220",
+      "https://images-na.ssl-images-amazon.com/images/I/81P9czAXyvL._AC_SL1500_.jpg"
+    ],
+    "artisan": "Ramesh Kumar",
+    "location": "Varanasi, Uttar Pradesh",
+    "story": "Traditional brass bell making using lost-wax casting technique.",
+    "description": "Melodious brass bell with traditional design. Height: 15 cm."
+  },
+  {
+    "id": "cotton-kurta-23",
+    "name": "Hand-embroidered Cotton Kurta",
+    "price": 1899,
+    "category": "textiles",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.dgF-_zvtYqPiY4pEcWawNQHaJ3?pid=Api&P=0&h=220", 
+      "https://dartstudio.in/wp-content/uploads/2021/02/Hand-Embroidered-Cotton-Kurta-DS3211-1-1000x1333.jpg"
+    ],
+    "artisan": "Zara Khan",
+    "location": "Lucknow, Uttar Pradesh",
+    "story": "Hand-embroidered cotton kurta with traditional Chikankari work.",
+    "description": "Elegant cotton kurta with hand embroidery. Available sizes: S, M, L, XL."
+  },
+  {
+    "id": "clay-pot-24",
+    "name": "Traditional Clay Pot",
+    "price": 399,
+    "category": "pottery",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.WbcYNh1gOok35BtV06UQqwHaEt?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/24401495/r/il/cebbc7/2597757594/il_1588xN.2597757594_o899.jpg"
+    ],
+    "artisan": "Ganga Devi",
+    "location": "Bikaner, Rajasthan",
+    "story": "Traditional clay pot made using age-old pottery techniques.",
+    "description": "Natural clay pot perfect for cooking. Capacity: 2 liters."
+  },
+  {
+    "id": "bamboo-lamp-25",
+    "name": "Bamboo Table Lamp",
+    "price": 1499,
+    "category": "bamboo",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.67T4Yro7YUZ2kufwSh8B0AHaGK?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/9299779/r/il/3d2519/2770234914/il_1588xN.2770234914_mcj1.jpg"
+    ],
+    "artisan": "Rajesh Das",
+    "location": "Assam",
+    "story": "Handcrafted bamboo table lamp with natural bamboo shade.",
+    "description": "Elegant bamboo table lamp. Height: 40 cm; Base: 20 cm."
+  },
+  {
+    "id": "silk-cushion-26",
+    "name": "Silk Cushion Cover",
+    "price": 999,
+    "category": "textiles",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.wZOzPXCk1r53ke-tc8D2twHaIJ?pid=Api&P=0&h=220",
+      "https://2.imimg.com/data2/XD/AH/MY-365721/silk-cushion-cover-1000x1000.jpg"
+    ],
+    "artisan": "Meena Patel",
+    "location": "Surat, Gujarat",
+    "story": "Handcrafted silk cushion cover with traditional motifs.",
+    "description": "Luxurious silk cushion cover. Size: 45 x 45 cm."
+  },
+  {
+    "id": "stone-paperweight-27",
+    "name": "Marble Paperweight",
+    "price": 599,
+    "category": "stonework",
+    "images": [
+      "https://www.awardsatlanta.com/productimages/mega/zoom_product_2060.jpg",
+      "https://chairish-prod.freetls.fastly.net/image/product/sized/68490813-eaac-4be6-b5ab-147f056264ea/large-marble-paperweight-2543?aspect=fit&width=640&height=640"
+    ],
+    "artisan": "Amit Kumar",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-carved marble paperweight with traditional Mughal design.",
+    "description": "Beautiful marble paperweight. Size: 8 x 8 x 4 cm."
+  },
+  {
+    "id": "jute-bag-28",
+    "name": "Handwoven Jute Bag",
+    "price": 799,
+    "category": "textiles",
+    "images": [
+      "https://tse4.mm.bing.net/th/id/OIP.moZ2ENRT4U_sy3S4_QWuQwHaHa?pid=Api&P=0&h=220",
+      "https://i.ebayimg.com/images/g/zTcAAOSwtYJl3FMu/s-l960.jpg"
+    ],
+    "artisan": "Rashida Begum",
+    "location": "West Bengal",
+    "story": "Handwoven jute bag using traditional weaving techniques.",
+    "description": "Eco-friendly jute bag with leather handles. Size: 30 x 35 cm."
+  },
+  {
+    "id": "leather-bag-29",
+    "name": "Hand-stitched Leather Bag",
+    "price": 2999,
+    "category": "leatherwork",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.mE2dlhxWSYFSh2zmai5hGwHaEK?pid=Api&P=0&h=220",
+      "https://i.pinimg.com/originals/2c/fe/57/2cfe57e7a5450374e154f9a4a9a8dd2e.jpg"
+    ],
+    "artisan": "Ahmed Raza",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-stitched leather bag using traditional saddle-stitching technique.",
+    "description": "Genuine leather bag with multiple compartments. Size: 35 x 25 x 10 cm."
+  },
+  {
+    "id": "ceramic-bowl-30",
+    "name": "Hand-thrown Ceramic Bowl",
+    "price": 899,
+    "category": "pottery",
+    "images": [
+      "https://tse3.mm.bing.net/th/id/OIP.7A6zdlKs8b-uYLu9B2vDKgHaE7?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/7090421/r/il/8e8f8f/5177712345/il_680x540.5177712345_saxa.jpg"
+    ],
+    "artisan": "Priya Verma",
+    "location": "Khurja, Uttar Pradesh",
+    "story": "Hand-thrown ceramic bowl with natural glaze finish.",
+    "description": "Beautiful ceramic bowl perfect for serving. Diameter: 20 cm; Depth: 8 cm."
+  },
+  {
+    "id": "silver-ring-31",
+    "name": "Handcrafted Silver Ring",
+    "price": 1499,
+    "category": "jewelry",
+    "images": [
+      "https://i.etsystatic.com/7493505/r/il/c0b371/2079323148/il_1140xN.2079323148_ctx1.jpg",
+      "https://static.vecteezy.com/system/resources/previews/043/513/328/large_2x/collection-of-handmade-silver-rings-with-natural-texture-handcraft-precious-item-photo.jpg"
+    ],
+    "artisan": "Rekha Sharma",
+    "location": "Jaipur, Rajasthan",
+    "story": "Traditional Rajasthani silver ring with intricate filigree work.",
+    "description": "Handcrafted silver ring with traditional motifs. Available sizes: 16, 17, 18, 19, 20."
+  },
+  {
+    "id": "coconut-shell-spoon-32",
+    "name": "Coconut Shell Spoon",
+    "price": 299,
+    "category": "natural",
+    "images": [
+      "https://i.etsystatic.com/26745464/r/il/75a5e6/2815839291/il_1140xN.2815839291_dgtj.jpg",
+      "https://i.etsystatic.com/12464726/r/il/d2368b/5637255701/il_1080xN.5637255701_fmt0.jpg"
+    ],
+    "artisan": "Maria D'Souza",
+    "location": "Goa",
+    "story": "Hand-carved coconut shell spoon, supporting sustainable practices.",
+    "description": "Natural coconut shell spoon with smooth finish. Length: 20 cm."
+  },
+  {
+    "id": "block-print-curtains-33",
+    "name": "Hand Block-printed Curtains",
+    "price": 2499,
+    "category": "textiles",
+    "images": [
+      "https://www.sundariihandmade.com/cdn/shop/files/5_1_0f75c0c4-eed8-4355-b06e-58ebbd9caee1.jpg?v=1698317528&width=1920",
+      "https://www.sundariihandmade.com/cdn/shop/files/2_1_08054b1c-226c-40bf-8b14-3cd837307910.jpg?v=1698316934&width=1920"
+    ],
+    "artisan": "Ramesh Verma",
+    "location": "Bagru, Rajasthan",
+    "story": "Traditional Bagru block-printed curtains using natural dyes.",
+    "description": "Cotton curtains with traditional block prints. Size: 120 x 240 cm."
+  },
+  {
+    "id": "iron-candle-holder-34",
+    "name": "Wrought Iron Candle Holder",
+    "price": 1299,
+    "category": "metalwork",
+    "images": [
+      "https://4.bp.blogspot.com/-F5LsfTL8tyo/V1N9el602SI/AAAAAAAAnnA/Od8X_Q8NbhAOKl_MmV7cfFur5dVnTq9SwCLcB/s1600/34243.JPG",
+      "https://cdn.shopify.com/s/files/1/0657/2031/products/wrought-iron-scrollwork-standing-circle-holder-trio_grande.jpg?v=1615469167"
+    ],
+    "artisan": "Bharat Kumar",
+    "location": "Delhi",
+    "story": "Hand-forged wrought iron candle holder using traditional techniques.",
+    "description": "Beautiful wrought iron candle holder. Height: 25 cm; Base: 15 cm."
+  },
+  {
+    "id": "bamboo-tray-35",
+    "name": "Bamboo Serving Tray",
+    "price": 699,
+    "category": "bamboo",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.dNBQ6zcasBkjzOsogVcSFwHaFL?pid=Api&P=0&h=220",
+      "https://i.etsystatic.com/26797273/r/il/1112ec/3132233517/il_1140xN.3132233517_gw31.jpg"
+    ],
+    "artisan": "Tara Das",
+    "location": "Sikkim",
+    "story": "Handcrafted bamboo serving tray with natural finish.",
+    "description": "Natural bamboo serving tray. Size: 40 x 30 cm."
+  },
+  {
+    "id": "silk-painting-36",
+    "name": "Hand-painted Silk Painting",
+    "price": 3999,
+    "category": "textiles",
+    "images": [
+      "https://tse4.mm.bing.net/th/id/OIP.Wpkc2tvh6RdU-rsWESDbBwHaJ4?pid=Api&P=0&h=220",
+      "https://tse2.mm.bing.net/th/id/OIP.VGzndZn3XZI6IRtbtav_MQHaJ4?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Anjali Mehta",
+    "location": "Mumbai, Maharashtra",
+    "story": "Hand-painted silk painting using traditional Kalamkari techniques.",
+    "description": "Exquisite hand-painted silk painting. Size: 50 x 70 cm."
+  },
+  {
+    "id": "wooden-spoon-37",
+    "name": "Hand-carved Wooden Spoon",
+    "price": 499,
+    "category": "woodwork",
+    "images": [
+      "https://i.pinimg.com/originals/82/48/c8/8248c815d121f8cdf25d67d97c7e3046.jpg",
+      "https://tse2.mm.bing.net/th/id/OIP.11ApNwETmHBtGR5kOs8FdgHaJ4?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Vikram Kumar",
+    "location": "Dehradun, Uttarakhand",
+    "story": "Hand-carved wooden spoon from sustainable teak wood.",
+    "description": "Beautiful wooden spoon with smooth finish. Length: 25 cm."
+  },
+  {
+    "id": "brass-incense-holder-38",
+    "name": "Handcrafted Brass Incense Holder",
+    "price": 899,
+    "category": "metalwork",
+    "images": [
+      "https://tse3.mm.bing.net/th/id/OIP.TEDAx42RnpNPrpI_C_Q0rgHaHa?pid=Api&P=0&h=220",
+      "https://m.media-amazon.com/images/I/61cIjttsDaL._AC_SS450_.jpg"
+    ],
+    "artisan": "Ramesh Singh",
+    "location": "Varanasi, Uttar Pradesh",
+    "story": "Traditional brass incense holder with spiritual significance.",
+    "description": "Beautiful brass incense holder. Height: 12 cm; Base: 8 cm."
+  },
+  {
+    "id": "cotton-dress-39",
+    "name": "Hand-embroidered Cotton Dress",
+    "price": 2299,
+    "category": "textiles",
+    "images": [
+      "https://i.etsystatic.com/23003764/r/il/481c59/3177164645/il_1588xN.3177164645_l81a.jpg",
+      "https://i.etsystatic.com/23003764/r/il/3cc089/3129448156/il_1588xN.3129448156_bzto.jpg"
+    ],
+    "artisan": "Zara Ahmed",
+    "location": "Lucknow, Uttar Pradesh",
+    "story": "Hand-embroidered cotton dress with traditional Chikankari work.",
+    "description": "Elegant cotton dress with hand embroidery. Available sizes: XS, S, M, L, XL."
+  },
+  {
+    "id": "clay-mug-40",
+    "name": "Traditional Clay Mug",
+    "price": 299,
+    "category": "pottery",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.rY00fSQEx1TNySBldL-GKAHaFv?pid=Api&P=0&h=220",
+      "https://tse1.mm.bing.net/th/id/OIP.O6__XtITF60Hq0rbCWHhPgHaHa?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Ganga Singh",
+    "location": "Bikaner, Rajasthan",
+    "story": "Traditional clay mug made using age-old pottery techniques.",
+    "description": "Natural clay mug perfect for drinking. Capacity: 300ml."
+  },
+  {
+    "id": "bamboo-mirror-41",
+    "name": "Bamboo Wall Mirror",
+    "price": 1899,
+    "category": "bamboo",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.z772UKjeC7NADfaSIoESiQHaHa?pid=Api&P=0&h=220",
+      "https://tse3.mm.bing.net/th/id/OIP.eRNOZUW7G7MgOPNk6P-TOQHaHa?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Rajesh Devi",
+    "location": "Assam",
+    "story": "Handcrafted bamboo wall mirror with natural bamboo frame.",
+    "description": "Elegant bamboo wall mirror. Size: 50 x 50 cm."
+  },
+  {
+    "id": "silk-throw-42",
+    "name": "Silk Throw Blanket",
+    "price": 2799,
+    "category": "textiles",
+    "images": [
+      "https://tse2.mm.bing.net/th/id/OIP.dDwkBlr187prCCzjOmVNlgHaHa?pid=Api&P=0&h=220",
+      "https://tse1.mm.bing.net/th/id/OIP._0oNrCwS8oAqq2lHfOJxrwHaJ4?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Meena Kumar",
+    "location": "Surat, Gujarat",
+    "story": "Handcrafted silk throw blanket with traditional motifs.",
+    "description": "Luxurious silk throw blanket. Size: 150 x 200 cm."
+  },
+  {
+    "id": "stone-bookend-43",
+    "name": "Marble Bookend",
+    "price": 799,
+    "category": "stonework",
+    "images": [
+      "https://tse4.mm.bing.net/th/id/OIP.g19BIrdRPhv55E0CqAK79QHaJl?pid=Api&P=0&h=220",
+      "https://tse3.mm.bing.net/th/id/OIP.aZMvIUHP0ssuUs6JldKKaQHaHf?pid=Api&P=0&h=220"
+    ],
+    "artisan": "Amit Singh",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-carved marble bookend with traditional Mughal design.",
+    "description": "Beautiful marble bookend. Size: 15 x 8 x 8 cm."
+  },
+  {
+    "id": "jute-placemat-44",
+    "name": "Handwoven Jute Placemat",
+    "price": 399,
+    "category": "textiles",
+    "images": [
+      "https://tse3.mm.bing.net/th/id/OIP.4ApUNz8TFNAhK78pm0HpUgHaHa?pid=Api&P=0&h=220",
+      "https://assets.pbimgs.com/pbimgs/rk/images/dp/wcm/202239/0567/mori-oval-coil-handwoven-jute-placemats-z.jpg"
+    ],
+    "artisan": "Rashida Khan",
+    "location": "West Bengal",
+    "story": "Handwoven jute placemat using traditional weaving techniques.",
+    "description": "Eco-friendly jute placemat. Size: 30 x 45 cm."
+  },
+  {
+    "id": "leather-belt-45",
+    "name": "Hand-stitched Leather Belt",
+    "price": 1299,
+    "category": "leatherwork",
+    "images": [
+      "https://tse3.mm.bing.net/th/id/OIP.Fos1IvsLo-vi_2JcPXKLvQHaFO?pid=Api&P=0&h=220",
+      "https://www.lgleatherworks.com/wp-content/uploads/2024/10/FullSizeRender-1-scaled.jpeg"
+    ],
+    "artisan": "Ahmed Khan",
+    "location": "Agra, Uttar Pradesh",
+    "story": "Hand-stitched leather belt using traditional saddle-stitching technique.",
+    "description": "Genuine leather belt with brass buckle. Available sizes: 32, 34, 36, 38, 40."
+  },
+  {
+    "id": "ceramic-vase-46",
+    "name": "Hand-thrown Ceramic Vase",
+    "price": 1299,
+    "category": "pottery",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.sHOahpgavGZI629UELCXhgHaHa?pid=Api&P=0&h=220",
+      "https://chairish-prod.freetls.fastly.net/image/product/sized/18269aad-d03a-486c-9ae0-0e14238b1481/rustic-hand-thrown-pottery-vase-7358?aspect=fit&width=640&height=640"
+    ],
+    "artisan": "Priya Sharma",
+    "location": "Khurja, Uttar Pradesh",
+    "story": "Hand-thrown ceramic vase with natural glaze finish.",
+    "description": "Beautiful ceramic vase perfect for flowers. Height: 25 cm; Diameter: 15 cm."
+  },
+  {
+    "id": "silver-earrings-47",
+    "name": "Handcrafted Silver Earrings",
+    "price": 899,
+    "category": "jewelry",
+    "images": [
+      "https://tse4.mm.bing.net/th/id/OIP.TsQHA8X0a3iCSVQh9irB7QHaHa?pid=Api&P=0&h=220",
+      "https://cdn.shopify.com/s/files/1/1057/3176/products/small_silver_earrings_artisan_jewelry_handmade_5_1024x1024@2x.jpg?v=1594506711"
+    ],
+    "artisan": "Rekha Verma",
+    "location": "Jaipur, Rajasthan",
+    "story": "Traditional Rajasthani silver earrings with intricate filigree work.",
+    "description": "Handcrafted silver earrings with traditional motifs. Weight: 15 grams."
+  },
+  {
+    "id": "coconut-shell-bowl-48",
+    "name": "Coconut Shell Salad Bowl",
+    "price": 599,
+    "category": "natural",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.ulP_bHu6Iw3aMPVVjCnwcQHaHa?pid=Api&P=0&h=220",
+      "https://m.media-amazon.com/images/I/51E-GEKLqIL._AC_.jpg"
+    ],
+    "artisan": "Maria Fernandes",
+    "location": "Goa",
+    "story": "Hand-carved coconut shell salad bowl, supporting sustainable practices.",
+    "description": "Natural coconut shell salad bowl. Diameter: 25 cm; Depth: 8 cm."
+  },
+  {
+    "id": "block-print-bedspread-49",
+    "name": "Hand Block-printed Bedspread",
+    "price": 3299,
+    "category": "textiles",
+    "images": [
+      "https://tse3.mm.bing.net/th/id/OIP.Mbi8l9w8Nywc8YZUkpyxwwHaJ4?pid=Api&P=0&h=220",
+      "https://www.emmasemporium.org/cdn/shop/products/thumbnail_IMG_0190_1024x1024@2x.jpg?v=1612862743"
+    ],
+    "artisan": "Ramesh Chandra",
+    "location": "Bagru, Rajasthan",
+    "story": "Traditional Bagru block-printed bedspread using natural dyes.",
+    "description": "Cotton bedspread with traditional block prints. Size: 200 x 250 cm."
+  },
+  {
+    "id": "iron-wall-hook-50",
+    "name": "Wrought Iron Wall Hook",
+    "price": 699,
+    "category": "metalwork",
+    "images": [
+      "https://tse1.mm.bing.net/th/id/OIP.SbGWywlB0z1Q6moxJhdafwHaJ4?pid=Api&P=0&h=220",
+      "http://www.wrought-iron-crafts.com/img/Tower-Boltas/wall-hook4.jpg"
+    ],
+    "artisan": "Bharat Singh",
+    "location": "Delhi",
+    "story": "Hand-forged wrought iron wall hook using traditional techniques.",
+    "description": "Beautiful wrought iron wall hook. Height: 20 cm; Hook length: 8 cm."
+  }
+]
